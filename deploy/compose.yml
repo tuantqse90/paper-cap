@@ -1,0 +1,31 @@
+# The hosted instance. The CoinGecko key comes from deploy/service.env (not in
+# the repository): the keys of .env.example.
+name: papercap
+services:
+  web:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+      args:
+        # Your own host name here: it is written into share cards and embed code.
+        NEXT_PUBLIC_SITE_URL: https://papercap.nerfdev.com
+    restart: unless-stopped
+    init: true
+    env_file: ./service.env
+    environment:
+      # A board is rebuilt in the background when it is older than this (12 hours).
+      BOARD_TTL_SEC: "43200"
+      # No more CoinGecko calls than this in one UTC day; what is cached keeps being served.
+      CG_DAILY_CAP: "15000"
+    ports:
+      - "127.0.0.1:7713:3210"
+    volumes:
+      # The response cache, so a restart does not start from nothing.
+      - cache:/app/.cache
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+volumes:
+  cache:

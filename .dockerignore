@@ -1,0 +1,13 @@
+node_modules
+.next
+.cache
+.git
+.env
+.env.*
+!.env.example
+deploy/service.env
+design
+docs
+tests
+*.tsbuildinfo
+.DS_Store

@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Paper Cap wallet</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0A0A0A}
+a{color:#F2EFE6}a:hover{color:#FF5A1F}
+button{font:inherit}
+.t{border-collapse:separate;border-spacing:0;overflow:clip}
+.t th,.t td{padding:14px 12px;border-bottom:1px solid #1E1E1C;font-weight:400}
+.t thead th{font-size:13px;font-weight:500;color:#9A968C}
+.t tbody tr:last-child td,.t tbody tr:last-child th{border-bottom:0}
+input[type=range]{accent-color:#FF5A1F}
+input::placeholder{color:#6F6C64}
+</style>
+</helmet>
+<div style="min-height: 100vh; background: #0A0A0A; color: #F2EFE6; font-family: 'Geist', system-ui, sans-serif; font-variant-numeric: tabular-nums">
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 40px; box-sizing: border-box">
+<header style="display: flex; align-items: center; gap: 32px; min-height: 72px; flex-wrap: wrap">
+<a href="Main.dc.html" style="display: flex; align-items: center; gap: 10px; color: #F2EFE6; text-decoration: none; font-weight: 800; font-size: 18px; letter-spacing: -0.02em; height: 44px"><span aria-hidden="true" style="width: 18px; height: 18px; border: 1.5px solid #F2EFE6; position: relative; display: block; box-sizing: border-box; flex: none"><span style="position: absolute; left: 0; bottom: 0; width: 6px; height: 6px; background: #FF5A1F"></span></span>Paper Cap</a>
+<nav style="display: flex; gap: 24px; font-size: 15px">
+<a href="Main.dc.html" style="color: #9A968C; text-decoration: none; font-weight: 400; height: 44px; display: flex; align-items: center">Tokens</a>
+<a href="Wallet.dc.html" style="color: #F2EFE6; text-decoration: none; font-weight: 600; height: 44px; display: flex; align-items: center">Wallet</a>
+<a href="Embed.dc.html" style="color: #9A968C; text-decoration: none; font-weight: 400; height: 44px; display: flex; align-items: center">Embed</a>
+</nav>
+<label style="margin-left: auto; display: flex; align-items: center; gap: 10px; height: 44px; padding: 0 14px; border: 1px solid #2C2C29; border-radius: 10px; flex: 0 1 300px; box-sizing: border-box">
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#9A968C" stroke-width="1.6" stroke-linecap="round"><circle cx="7" cy="7" r="5"></circle><path d="M11 11l3.5 3.5"></path></svg>
+<input aria-label="Search a token or address" placeholder="Token or address" style="background: transparent; border: 0; outline: 0; color: #F2EFE6; font: inherit; font-size: 15px; flex: 1; min-width: 0">
+</label>
+</header>
+<section style="padding: 64px 0 56px; display: flex; flex-direction: column; gap: 28px">
+<h1 style="margin: 0; font-size: clamp(40px, 6vw, 80px); line-height: 1; letter-spacing: -0.04em; font-weight: 800">Check a wallet</h1>
+<div style="display: flex; gap: 10px; flex-wrap: wrap">
+<input aria-label="Solana wallet address" value="{{addr}}" onChange="{{type}}" placeholder="Solana address" style="flex: 999 1 420px; min-width: 0; height: 56px; padding: 0 18px; border: 1px solid #3A3A36; border-radius: 12px; background: transparent; color: #F2EFE6; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 15px; outline: 0; box-sizing: border-box">
+<button style="height: 56px; padding: 0 24px; border-radius: 12px; font-size: 16px; font-weight: 700; cursor: pointer; box-sizing: border-box; border: 0; background: #FF5A1F; color: #0A0A0A">Check</button>
+<button style="height: 56px; padding: 0 24px; border-radius: 12px; font-size: 16px; font-weight: 700; cursor: pointer; box-sizing: border-box; border: 1px solid #3A3A36; background: transparent; color: #F2EFE6">Connect wallet</button>
+</div>
+</section>
+<section style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 32px; padding-bottom: 36px">
+<div style="display: flex; flex-direction: column; gap: 6px"><div style="color: #9A968C; font-size: 15px">On paper</div><div style="font-size: clamp(44px, 6vw, 84px); line-height: 1; font-weight: 800; letter-spacing: -0.04em; color: #F2EFE6">$45.7M</div></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><div style="color: #9A968C; font-size: 15px">Can leave</div><div style="font-size: clamp(44px, 6vw, 84px); line-height: 1; font-weight: 800; letter-spacing: -0.04em; color: #FF5A1F">$10.6M</div></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><div style="color: #9A968C; font-size: 15px">Haircut</div><div style="font-size: clamp(44px, 6vw, 84px); line-height: 1; font-weight: 800; letter-spacing: -0.04em; color: #F2EFE6">77%</div></div>
+</section>
+<div style="position: relative; height: 56px; border: 1.5px solid rgba(242,239,230,0.6); background: repeating-linear-gradient(135deg, rgba(242,239,230,0.18) 0 1.5px, transparent 1.5px 9px); box-sizing: border-box"><div style="position: absolute; left: 0; top: 0; bottom: 0; width: 23.3%; min-width: 3px; background: #FF5A1F"></div></div>
+<section style="padding-top: 72px; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 8px"><h2 style="margin: 0; font-size: 28px; font-weight: 700; letter-spacing: -0.02em">24 bags</h2><span style="color: #9A968C; font-size: 15px; font-family: 'Geist Mono', ui-monospace, monospace">CLNE…JZDL</span></div>
+<div style="position: relative; aspect-ratio: 1120 / 440">
+<div style="position: absolute; left: 0.000%; top: 0.000%; width: 60.052%; height: 100.000%; padding: 2px; box-sizing: border-box"><div style="position: relative; width: 100%; height: 100%; border: 1px solid rgba(242,239,230,0.5); background: repeating-linear-gradient(135deg, rgba(242,239,230,0.18) 0 1.5px, transparent 1.5px 9px); box-sizing: border-box; overflow: hidden"><div style="position: absolute; left: 0; right: 0; bottom: 0; height: 3.8%; background: #FF5A1F"></div><div style="position: absolute; left: 20px; top: 18px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 44px; font-weight: 800; letter-spacing: -0.04em; line-height: 1">BAN</span><span style="font-size: 18px">$27.4M on paper</span><span style="font-size: 18px; color: #FF5A1F; font-weight: 600">$1.03M can leave</span></div></div></div>
+<div style="position: absolute; left: 60.052%; top: 0.000%; width: 13.504%; height: 59.750%; padding: 2px; box-sizing: border-box"><div style="position: relative; width: 100%; height: 100%; border: 1px solid rgba(242,239,230,0.5); background: repeating-linear-gradient(135deg, rgba(242,239,230,0.18) 0 1.5px, transparent 1.5px 9px); box-sizing: border-box; overflow: hidden"><div style="position: absolute; left: 0; right: 0; bottom: 0; height: 29.1%; background: #FF5A1F"></div><div style="position: absolute; left: 10px; top: 8px; color: #F2EFE6; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 17px; font-weight: 800; letter-spacing: -0.02em">USELESS</span><span style="font-size: 13px">$3.69M</span></div></div></div>
+<div style="position: absolute; left: 60.052%; top: 59.750%; width: 13.504%; height: 40.250%; padding: 2px; box-sizing: border-box"><div style="position: relative; width: 100%; height: 100%; border: 1px solid rgba(242,239,230,0.5); background: repeating-linear-gradient(135deg, rgba(242,239,230,0.18) 0 1.5px, transparent 1.5px 9px); box-sizing: border-box; overflow: hidden"><div style="position: absolute; left: 0; right: 0; bottom: 0; height: 32.8%; background: #FF5A1F"></div><div style="position: absolute; left: 10px; top: 8px; color: #F2EFE6; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 17px; font-weight: 800; letter-spacing: -0.02em">PIPPIN</span><span style="font-size: 13px">$2.48M</span></div></div></div>
+<div style="position: absolute; left: 73.557%; top: 0.000%; width: 13.280%; height: 33.486%; padding: 2px; box-sizing: border-box"><div style="position: relative; width: 100%; height: 100%; border: 1px solid rgba(242,239,230,0.5); background: repeating-linear-gradient(135deg, rgba(242,239,230,0.18) 0 1.5px, transparent 1.5px 9px); box-sizing: border-box; overflow: hidden"><div style="position: absolute; left: 0; right: 0; bottom: 0; height: 51.5%; background: #FF5A1F"></div><div style="position: absolute; left: 10px; top: 8px; color: #F2EFE6; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 17px; font-weight: 800; letter-spacing: -0.02em">FARTCOIN</span><span style="font-size: 13px">$2.03M</span></div></div></div>
+<div style="position: absolute; left: 86.837%; top: 0.000%; width: 13.163%; height: 33.486%; padding: 2px; box-sizing: border-box"><div style="position: relative; width: 100%; height: 100%; border: 1px solid rgba(242,239,230,0.5); background: repeating-linear-gradient(135deg, rgba(242,239,230,0.18) 0 1.5px, transparent 1.5px 9px); box-sizing: border-box; overflow: hidden"><div style="position: absolute; left: 0; right: 0; bottom: 0; height: 51.9%; background: #FF5A1F"></div><div style="position: absolute; left: 10px; top: 8px; color: #F2EFE6; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 17px; font-weight: 800; letter-spacing: -0.02em">TRUMP</span><span style="font-size: 13px">$2.01M</span></div></div></div>
+<div style="position: absolute; left: 73.557%; top: 33.486%; width: 9.291%; height: 25.799%; padding: 2px; box-sizing: border-box"><div style="position: relative; width: 100%; height: 100%; border: 1px solid rgba(242,239,230,0.5); background: repeating-linear-gradient(135deg, rgba(242,239,230,0.18) 0 1.5px, transparent 1.5px 9px); box-sizing: border-box; overflow: hidden"><div style="position: absolute; left: 0; right: 0; bottom: 0; height: 65.6%; background: #FF5A1F"></div><div style="position: absolute; left: 10px; bottom: 8px; color: #0A0A0A; font-size: 12px; font-weight: 700">PENGU</div></div></div>
+<div style="position: absolute; left: 73.557%; top: 59.285%; width: 9.291%; height: 20.558%; padding: 2px; box-sizing: border-box"><div style="position: relative; width: 100%; height: 100%; border: 1px solid rgba(242,239,230,0.5); background: repeating-linear-gradient(135deg, rgba(242,239,230,0.18) 0 1.5px, transparent 1.5px 9px); box-sizing: border-box; overflow: hidden"><div style="position: absolute; left: 0; right: 0; bottom: 0; height: 66.0%; background: #FF5A1F"></div><div style="position: absolute; left: 10px; bottom: 8px; color: #0A0A0A; font-size: 12px; font-weight: 700">WIF</div></div></div>
+<div style="position: absolute; left: 73.557%; top: 79.844%; width: 9.291%; height: 20.156%; padding: 2px; box-sizing: border-box"><div style="position: relative; width: 100%; height: 100%; border: 1px solid rgba(242,239,230,0.5); background: repeating-linear-gradient(135deg, rgba(242,239,230,0.18) 0 1.5px, transparent 1.5px 9px); box-sizing: border-box; overflow: hidden"><div style="position: absolute; left: 0; right: 0; bottom: 0; height: 82.6%; background: #FF5A1F"></div><div style="position: absolute; left: 10px; bottom: 8px; color: #0A0A0A; font-size: 12px; font-weight: 700">BOME</div></div></div>
+<div style="position: absolute; left: 82.848%; top: 33.486%; width: 9.115%; height: 19.104%; padding: 2px; box-sizing: border-box"><div style="position: relative; width: 100%; height: 100%; border: 1px solid rgba(242,239,230,0.5); background: repeating-linear-gradient(135deg, rgba(242,239,230,0.18) 0 1.5px, transparent 1.5px 9px); box-sizing: border-box; overflow: hidden"><div style="position: absolute; left: 0; right: 0; bottom: 0; height: 81.1%; background: #FF5A1F"></div><div style="position: absolute; left: 10px; bottom: 8px; color: #0A0A0A; font-size: 12px; font-weight: 700">MELANIA</div></div></div>
+<div style="position: absolute; left: 91.964%; top: 33.486%; width: 8.036%; height: 19.104%; padding: 2px; box-sizing: border-box"><div style="position: relative; width: 100%; height: 100%; border: 1px solid rgba(242,239,230,0.5); background: repeating-linear-gradient(135deg, rgba(242,239,230,0.18) 0 1.5px, transparent 1.5px 9px); box-sizing: border-box; overflow: hidden"><div style="position: absolute; left: 0; right: 0; bottom: 0; height: 60.4%; background: #FF5A1F"></div><div style="position: absolute; left: 10px; bottom: 8px; color: #0A0A0A; font-size: 12px; font-weight: 700">ZEREBRO</div></div></div>
+<div style="position: absolute; left: 82.848%; top: 52.590%; width: 8.900%; height: 14.439%; padding: 2px; box-sizing: border-box"><div style="position: relative; width: 100%; height: 100%; border: 1px solid rgba(242,239,230,0.5); background: repeating-linear-gradient(135deg, rgba(242,239,230,0.18) 0 1.5px, transparent 1.5px 9px); box-sizing: border-box; overflow: hidden"><div style="position: absolute; left: 0; right: 0; bottom: 0; height: 77.7%; background: #FF5A1F"></div><div style="position: absolute; left: 10px; bottom: 8px; color: #0A0A0A; font-size: 12px; font-weight: 700">POPCAT</div></div></div>
+<div style="position: absolute; left: 91.748%; top: 52.590%; width: 8.252%; height: 14.439%; padding: 2px; box-sizing: border-box"><div style="position: relative; width: 100%; height: 100%; border: 1px solid rgba(242,239,230,0.5); background: repeating-linear-gradient(135deg, rgba(242,239,230,0.18) 0 1.5px, transparent 1.5px 9px); box-sizing: border-box; overflow: hidden"><div style="position: absolute; left: 0; right: 0; bottom: 0; height: 61.1%; background: #FF5A1F"></div><div style="position: absolute; left: 10px; bottom: 8px; color: #0A0A0A; font-size: 12px; font-weight: 700">MOODENG</div></div></div>
+<div style="position: absolute; left: 82.848%; top: 67.029%; width: 5.084%; height: 16.604%; padding: 2px; box-sizing: border-box"><div style="position: relative; width: 100%; height: 100%; border: 1px solid rgba(242,239,230,0.5); background: repeating-linear-gradient(135deg, rgba(242,239,230,0.18) 0 1.5px, transparent 1.5px 9px); box-sizing: border-box; overflow: hidden"><div style="position: absolute; left: 0; right: 0; bottom: 0; height: 61.4%; background: #FF5A1F"></div></div></div>
+<div style="position: absolute; left: 82.848%; top: 83.634%; width: 5.084%; height: 16.366%; padding: 2px; box-sizing: border-box"><div style="position: relative; width: 100%; height: 100%; border: 1px solid rgba(242,239,230,0.5); background: repeating-linear-gradient(135deg, rgba(242,239,230,0.18) 0 1.5px, transparent 1.5px 9px); box-sizing: border-box; overflow: hidden"><div style="position: absolute; left: 0; right: 0; bottom: 0; height: 66.3%; background: #FF5A1F"></div></div></div>
+<div style="position: absolute; left: 87.932%; top: 67.029%; width: 6.219%; height: 13.031%; padding: 2px; box-sizing: border-box"><div style="position: relative; width: 100%; height: 100%; border: 1px solid rgba(242,239,230,0.5); background: repeating-linear-gradient(135deg, rgba(242,239,230,0.18) 0 1.5px, transparent 1.5px 9px); box-sizing: border-box; overflow: hidden"><div style="position: absolute; left: 0; right: 0; bottom: 0; height: 55.7%; background: #FF5A1F"></div></div></div>
+<div style="position: absolute; left: 94.151%; top: 67.029%; width: 5.849%; height: 13.031%; padding: 2px; box-sizing: border-box"><div style="position: relative; width: 100%; height: 100%; border: 1px solid rgba(242,239,230,0.5); background: repeating-linear-gradient(135deg, rgba(242,239,230,0.18) 0 1.5px, transparent 1.5px 9px); box-sizing: border-box; overflow: hidden"><div style="position: absolute; left: 0; right: 0; bottom: 0; height: 55.1%; background: #FF5A1F"></div></div></div>
+<div style="position: absolute; left: 87.932%; top: 80.061%; width: 4.961%; height: 11.753%; padding: 2px; box-sizing: border-box"><div style="position: relative; width: 100%; height: 100%; border: 1px solid rgba(242,239,230,0.5); background: repeating-linear-gradient(135deg, rgba(242,239,230,0.18) 0 1.5px, transparent 1.5px 9px); box-sizing: border-box; overflow: hidden"><div style="position: absolute; left: 0; right: 0; bottom: 0; height: 77.3%; background: #FF5A1F"></div></div></div>
+<div style="position: absolute; left: 87.932%; top: 91.814%; width: 4.961%; height: 8.186%; padding: 2px; box-sizing: border-box"><div style="position: relative; width: 100%; height: 100%; border: 1px solid rgba(242,239,230,0.5); background: repeating-linear-gradient(135deg, rgba(242,239,230,0.18) 0 1.5px, transparent 1.5px 9px); box-sizing: border-box; overflow: hidden"><div style="position: absolute; left: 0; right: 0; bottom: 0; height: 70.9%; background: #FF5A1F"></div></div></div>
+<div style="position: absolute; left: 92.893%; top: 80.061%; width: 3.607%; height: 9.756%; padding: 2px; box-sizing: border-box"><div style="position: relative; width: 100%; height: 100%; border: 1px solid rgba(242,239,230,0.5); background: repeating-linear-gradient(135deg, rgba(242,239,230,0.18) 0 1.5px, transparent 1.5px 9px); box-sizing: border-box; overflow: hidden"><div style="position: absolute; left: 0; right: 0; bottom: 0; height: 84.4%; background: #FF5A1F"></div></div></div>
+<div style="position: absolute; left: 96.499%; top: 80.061%; width: 3.501%; height: 9.756%; padding: 2px; box-sizing: border-box"><div style="position: relative; width: 100%; height: 100%; border: 1px solid rgba(242,239,230,0.5); background: repeating-linear-gradient(135deg, rgba(242,239,230,0.18) 0 1.5px, transparent 1.5px 9px); box-sizing: border-box; overflow: hidden"><div style="position: absolute; left: 0; right: 0; bottom: 0; height: 69.0%; background: #FF5A1F"></div></div></div>
+<div style="position: absolute; left: 92.893%; top: 89.817%; width: 2.422%; height: 10.183%; padding: 2px; box-sizing: border-box"><div style="position: relative; width: 100%; height: 100%; border: 1px solid rgba(242,239,230,0.5); background: repeating-linear-gradient(135deg, rgba(242,239,230,0.18) 0 1.5px, transparent 1.5px 9px); box-sizing: border-box; overflow: hidden"><div style="position: absolute; left: 0; right: 0; bottom: 0; height: 96.1%; background: #FF5A1F"></div></div></div>
+<div style="position: absolute; left: 95.315%; top: 89.817%; width: 3.330%; height: 5.409%; padding: 2px; box-sizing: border-box"><div style="position: relative; width: 100%; height: 100%; border: 1px solid rgba(242,239,230,0.5); background: repeating-linear-gradient(135deg, rgba(242,239,230,0.18) 0 1.5px, transparent 1.5px 9px); box-sizing: border-box; overflow: hidden"><div style="position: absolute; left: 0; right: 0; bottom: 0; height: 88.4%; background: #FF5A1F"></div></div></div>
+<div style="position: absolute; left: 95.315%; top: 95.226%; width: 3.330%; height: 4.774%; padding: 2px; box-sizing: border-box"><div style="position: relative; width: 100%; height: 100%; border: 1px solid rgba(242,239,230,0.5); background: repeating-linear-gradient(135deg, rgba(242,239,230,0.18) 0 1.5px, transparent 1.5px 9px); box-sizing: border-box; overflow: hidden"><div style="position: absolute; left: 0; right: 0; bottom: 0; height: 91.6%; background: #FF5A1F"></div></div></div>
+<div style="position: absolute; left: 98.645%; top: 89.817%; width: 1.355%; height: 10.183%; padding: 2px; box-sizing: border-box"><div style="position: relative; width: 100%; height: 100%; border: 1px solid rgba(242,239,230,0.5); background: repeating-linear-gradient(135deg, rgba(242,239,230,0.18) 0 1.5px, transparent 1.5px 9px); box-sizing: border-box; overflow: hidden"><div style="position: absolute; left: 0; right: 0; bottom: 0; height: 90.1%; background: #FF5A1F"></div></div></div>
+</div>
+</section>
+<section style="padding-top: 56px">
+<div style="overflow-x: auto">
+<table class="t" style="width: 100%; min-width: 820px; font-size: 16px">
+<thead>
+<tr>
+<th scope="col" style="width: 28%; text-align: left">Token</th>
+<th scope="col" style="width: 12%; text-align: right">Holder rank</th>
+<th scope="col" style="width: 14%; text-align: right">On paper</th>
+<th scope="col" style="width: 14%; text-align: right">Can leave</th>
+<th scope="col" style="width: 12%; text-align: right">Haircut</th>
+<th scope="col" style="width: 20%"><br></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row" style="text-align: left"><a href="Token.dc.html" style="display: flex; align-items: center; gap: 12px; color: #F2EFE6; text-decoration: none; min-height: 44px"><img src="/_blob/45fac6e530f951e10ac6def6863de022" alt="" style="width: 36px; height: 36px; border-radius: 50%; object-fit: cover; flex: none"><span style="font-weight: 700">BAN</span><span style="color: #9A968C">Comedian</span></a></th>
+<td style="text-align: right; color: #9A968C">1</td>
+<td style="text-align: right">$27.4M</td>
+<td style="text-align: right; color: #FF5A1F">$1.03M</td>
+<td style="text-align: right; font-weight: 800; font-size: 20px; letter-spacing: -0.02em">96%</td>
+<td><div style="position: relative; height: 14px; border: 1px solid rgba(242,239,230,0.45); background: repeating-linear-gradient(135deg, rgba(242,239,230,0.18) 0 1px, transparent 1px 6px); box-sizing: border-box"><div style="position: absolute; left: 0; top: 0; bottom: 0; width: 3.8%; min-width: 2px; background: #FF5A1F"></div></div></td>
+</tr>
+<tr>
+<th scope="row" style="text-align: left"><a href="Token.dc.html" style="display: flex; align-items: center; gap: 12px; color: #F2EFE6; text-decoration: none; min-height: 44px"><img src="/_blob/cb814460e5caf35b467334139b6546ee" alt="" style="width: 36px; height: 36px; border-radius: 50%; object-fit: cover; flex: none"><span style="font-weight: 700">USELESS</span><span style="color: #9A968C">Useless Coin</span></a></th>
+<td style="text-align: right; color: #9A968C">3</td>
+<td style="text-align: right">$3.69M</td>
+<td style="text-align: right; color: #FF5A1F">$1.07M</td>
+<td style="text-align: right; font-weight: 800; font-size: 20px; letter-spacing: -0.02em">71%</td>
+<td><div style="position: relative; height: 14px; border: 1px solid rgba(242,239,230,0.45); background: repeating-linear-gradient(135deg, rgba(242,239,230,0.18) 0 1px, transparent 1px 6px); box-sizing: border-box"><div style="position: absolute; left: 0; top: 0; bottom: 0; width: 29.1%; min-width: 2px; background: #FF5A1F"></div></div></td>
+</tr>
+<tr>
+<th scope="row" style="text-align: left"><a href="Token.dc.html" style="display: flex; align-items: center; gap: 12px; color: #F2EFE6; text-decoration: none; min-height: 44px"><img src="/_blob/e97257e46bcd70954de9aab2b4363404" alt="" style="width: 36px; height: 36px; border-radius: 50%; object-fit: cover; flex: none"><span style="font-weight: 700">PIPPIN</span><span style="color: #9A968C">Pippin</span></a></th>
+<td style="text-align: right; color: #9A968C">1</td>
+<td style="text-align: right">$2.48M</td>
+<td style="text-align: right; color: #FF5A1F">$815K</td>
+<td style="text-align: right; font-weight: 800; font-size: 20px; letter-spacing: -0.02em">67%</td>
+<td><div style="position: relative; height: 14px; border: 1px solid rgba(242,239,230,0.45); background: repeating-linear-gradient(135deg, rgba(242,239,230,0.18) 0 1px, transparent 1px 6px); box-sizing: border-box"><div style="position: absolute; left: 0; top: 0; bottom: 0; width: 32.8%; min-width: 2px; background: #FF5A1F"></div></div></td>
+</tr>
+<tr>
+<th scope="row" style="text-align: left"><a href="Token.dc.html" style="display: flex; align-items: center; gap: 12px; color: #F2EFE6; text-decoration: none; min-height: 44px"><img src="/_blob/282e9ea50b4583558346a64aa7c29e94" alt="" style="width: 36px; height: 36px; border-radius: 50%; object-fit: cover; flex: none"><span style="font-weight: 700">FARTCOIN</span><span style="color: #9A968C">Fartcoin</span></a></th>
+<td style="text-align: right; color: #9A968C">4</td>
+<td style="text-align: right">$2.03M</td>
+<td style="text-align: right; color: #FF5A1F">$1.05M</td>
+<td style="text-align: right; font-weight: 800; font-size: 20px; letter-spacing: -0.02em">48%</td>
+<td><div style="position: relative; height: 14px; border: 1px solid rgba(242,239,230,0.45); background: repeating-linear-gradient(135deg, rgba(242,239,230,0.18) 0 1px, transparent 1px 6px); box-sizing: border-box"><div style="position: absolute; left: 0; top: 0; bottom: 0; width: 51.5%; min-width: 2px; background: #FF5A1F"></div></div></td>
+</tr>
+<tr>
+<th scope="row" style="text-align: left"><a href="Token.dc.html" style="display: flex; align-items: center; gap: 12px; color: #F2EFE6; text-decoration: none; min-height: 44px"><img src="/_blob/9ca0aea8547894f06a6320d93a355157" alt="" style="width: 36px; height: 36px; border-radius: 50%; object-fit: cover; flex: none"><span style="font-weight: 700">TRUMP</span><span style="color: #9A968C">Official Trump</span></a></th>
+<td style="text-align: right; color: #9A968C">18</td>
+<td style="text-align: right">$2.01M</td>
+<td style="text-align: right; color: #FF5A1F">$1.05M</td>
+<td style="text-align: right; font-weight: 800; font-size: 20px; letter-spacing: -0.02em">48%</td>
+<td><div style="position: relative; height: 14px; border: 1px solid rgba(242,239,230,0.45); background: repeating-linear-gradient(135deg, rgba(242,239,230,0.18) 0 1px, transparent 1px 6px); box-sizing: border-box"><div style="position: absolute; left: 0; top: 0; bottom: 0; width: 51.9%; min-width: 2px; background: #FF5A1F"></div></div></td>
+</tr>
+<tr>
+<th scope="row" style="text-align: left"><a href="Token.dc.html" style="display: flex; align-items: center; gap: 12px; color: #F2EFE6; text-decoration: none; min-height: 44px"><img src="/_blob/2a0cc9e69a9d317e25fb28e541994914" alt="" style="width: 36px; height: 36px; border-radius: 50%; object-fit: cover; flex: none"><span style="font-weight: 700">PENGU</span><span style="color: #9A968C">Pudgy Penguins</span></a></th>
+<td style="text-align: right; color: #9A968C">40</td>
+<td style="text-align: right">$1.09M</td>
+<td style="text-align: right; color: #FF5A1F">$719K</td>
+<td style="text-align: right; font-weight: 800; font-size: 20px; letter-spacing: -0.02em">34%</td>
+<td><div style="position: relative; height: 14px; border: 1px solid rgba(242,239,230,0.45); background: repeating-linear-gradient(135deg, rgba(242,239,230,0.18) 0 1px, transparent 1px 6px); box-sizing: border-box"><div style="position: absolute; left: 0; top: 0; bottom: 0; width: 65.6%; min-width: 2px; background: #FF5A1F"></div></div></td>
+</tr>
+<tr>
+<th scope="row" style="text-align: left"><a href="Token.dc.html" style="display: flex; align-items: center; gap: 12px; color: #F2EFE6; text-decoration: none; min-height: 44px"><img src="/_blob/86400b041d1b0c2b1f485e0cad62b6b6" alt="" style="width: 36px; height: 36px; border-radius: 50%; object-fit: cover; flex: none"><span style="font-weight: 700">WIF</span><span style="color: #9A968C">dogwifhat</span></a></th>
+<td style="text-align: right; color: #9A968C">28</td>
+<td style="text-align: right">$872K</td>
+<td style="text-align: right; color: #FF5A1F">$576K</td>
+<td style="text-align: right; font-weight: 800; font-size: 20px; letter-spacing: -0.02em">34%</td>
+<td><div style="position: relative; height: 14px; border: 1px solid rgba(242,239,230,0.45); background: repeating-linear-gradient(135deg, rgba(242,239,230,0.18) 0 1px, transparent 1px 6px); box-sizing: border-box"><div style="position: absolute; left: 0; top: 0; bottom: 0; width: 66.0%; min-width: 2px; background: #FF5A1F"></div></div></td>
+</tr>
+<tr>
+<th scope="row" style="text-align: left"><a href="Token.dc.html" style="display: flex; align-items: center; gap: 12px; color: #F2EFE6; text-decoration: none; min-height: 44px"><img src="/_blob/371747076e515dc357b1d7fa306f4ce1" alt="" style="width: 36px; height: 36px; border-radius: 50%; object-fit: cover; flex: none"><span style="font-weight: 700">BOME</span><span style="color: #9A968C">Book of Meme</span></a></th>
+<td style="text-align: right; color: #9A968C">6</td>
+<td style="text-align: right">$855K</td>
+<td style="text-align: right; color: #FF5A1F">$706K</td>
+<td style="text-align: right; font-weight: 800; font-size: 20px; letter-spacing: -0.02em">17%</td>
+<td><div style="position: relative; height: 14px; border: 1px solid rgba(242,239,230,0.45); background: repeating-linear-gradient(135deg, rgba(242,239,230,0.18) 0 1px, transparent 1px 6px); box-sizing: border-box"><div style="position: absolute; left: 0; top: 0; bottom: 0; width: 82.6%; min-width: 2px; background: #FF5A1F"></div></div></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div style="padding-top: 20px"><button style="height: 44px; padding: 0 18px; border-radius: 10px; border: 1px solid #3A3A36; background: transparent; color: #F2EFE6; font-size: 15px; font-weight: 600; cursor: pointer">Show all 24</button></div>
+</section>
+<footer style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; padding: 40px 0 48px; color: #9A968C; font-size: 14px">
+<span>Solana DEX pools only</span>
+<a href="https://www.coingecko.com/en/api" style="color: #9A968C">Data by CoinGecko</a>
+</footer>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2000}}'>
+class Component extends DCLogic {
+renderVals() {
+const st = this.state || {};
+return { addr: st.addr != null ? st.addr : 'CLNEVwuSAiGsvPtE74yLhda4beNfd8qfZXVKkUcAJZDL', type: (e) => this.setState({ addr: e.target.value }) };
+}
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-13T16:45:00Z"
+ },
+ "title": "Paper Cap",
+ "launch": {
+  "view": "canvas"
+ },
+ "pages": [],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 2440,
+   "title": "Tokens",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Token.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 1440,
+   "h": 3120,
+   "title": "Token",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Wallet.dc.html": {
+   "x": 3040,
+   "y": 0,
+   "w": 1440,
+   "h": 2000,
+   "title": "Wallet",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Card.dc.html": {
+   "x": 4560,
+   "y": 0,
+   "w": 1200,
+   "h": 630,
+   "title": "Share card"
+  },
+  "Embed.dc.html": {
+   "x": 5840,
+   "y": 0,
+   "w": 1440,
+   "h": 840,
+   "title": "Embed",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Phone.dc.html": {
+   "x": 7360,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Phone",
+   "is_interactive": true
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "Token.dc.html",
+  "Wallet.dc.html",
+  "Card.dc.html",
+  "Embed.dc.html",
+  "Phone.dc.html"
+ ],
+ "notes": {},
+ "designSystems": []
+}

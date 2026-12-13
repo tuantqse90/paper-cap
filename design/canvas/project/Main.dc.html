@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Paper Cap tokens</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0A0A0A}
+a{color:#F2EFE6}a:hover{color:#FF5A1F}
+button{font:inherit}
+.t{border-collapse:separate;border-spacing:0;overflow:clip}
+.t th,.t td{padding:14px 12px;border-bottom:1px solid #1E1E1C;font-weight:400}
+.t thead th{font-size:13px;font-weight:500;color:#9A968C}
+.t tbody tr:last-child td,.t tbody tr:last-child th{border-bottom:0}
+input[type=range]{accent-color:#FF5A1F}
+input::placeholder{color:#6F6C64}
+</style>
+</helmet>
+<div style="min-height: 100vh; background: #0A0A0A; color: #F2EFE6; font-family: 'Geist', system-ui, sans-serif; font-variant-numeric: tabular-nums">
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 40px; box-sizing: border-box">
+<header style="display: flex; align-items: center; gap: 32px; min-height: 72px; flex-wrap: wrap">
+<a href="Main.dc.html" style="display: flex; align-items: center; gap: 10px; color: #F2EFE6; text-decoration: none; font-weight: 800; font-size: 18px; letter-spacing: -0.02em; height: 44px"><span aria-hidden="true" style="width: 18px; height: 18px; border: 1.5px solid #F2EFE6; position: relative; display: block; box-sizing: border-box; flex: none"><span style="position: absolute; left: 0; bottom: 0; width: 6px; height: 6px; background: #FF5A1F"></span></span>Paper Cap</a>
+<nav style="display: flex; gap: 24px; font-size: 15px">
+<a href="Main.dc.html" style="color: #F2EFE6; text-decoration: none; font-weight: 600; height: 44px; display: flex; align-items: center">Tokens</a>
+<a href="Wallet.dc.html" style="color: #9A968C; text-decoration: none; font-weight: 400; height: 44px; display: flex; align-items: center">Wallet</a>
+<a href="Embed.dc.html" style="color: #9A968C; text-decoration: none; font-weight: 400; height: 44px; display: flex; align-items: center">Embed</a>
+</nav>
+<label style="margin-left: auto; display: flex; align-items: center; gap: 10px; height: 44px; padding: 0 14px; border: 1px solid #2C2C29; border-radius: 10px; flex: 0 1 300px; box-sizing: border-box">
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#9A968C" stroke-width="1.6" stroke-linecap="round"><circle cx="7" cy="7" r="5"></circle><path d="M11 11l3.5 3.5"></path></svg>
+<input aria-label="Search a token or address" placeholder="Token or address" style="background: transparent; border: 0; outline: 0; color: #F2EFE6; font: inherit; font-size: 15px; flex: 1; min-width: 0">
+</label>
+</header>
+<section style="padding: 72px 0 56px; display: flex; flex-direction: column; gap: 36px">
+<h1 style="margin: 0; font-size: clamp(44px, 8.6vw, 124px); line-height: 0.95; letter-spacing: -0.045em; font-weight: 800">$1.45B on paper.<br><span style="color: #FF5A1F">$43.3M can leave.</span></h1>
+<div style="position: relative; height: 64px; border: 1.5px solid rgba(242,239,230,0.6); background: repeating-linear-gradient(135deg, rgba(242,239,230,0.18) 0 1.5px, transparent 1.5px 9px); box-sizing: border-box"><div style="position: absolute; left: 0; top: 0; bottom: 0; width: 3.0%; min-width: 3px; background: #FF5A1F"></div></div>
+<div style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; color: #9A968C; font-size: 14px"><span>40 largest Solana memecoins</span><span>13 Dec 2026, 16:31 UTC</span></div>
+</section>
+<section style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 32px; padding: 8px 0 72px">
+<div style="display: flex; flex-direction: column; gap: 6px"><div style="font-size: 44px; line-height: 1; font-weight: 800; letter-spacing: -0.03em; color: #F2EFE6">24x</div><div style="color: #9A968C; font-size: 15px">Median paper ratio</div></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><div style="font-size: 44px; line-height: 1; font-weight: 800; letter-spacing: -0.03em; color: #F2EFE6">5 of 40</div><div style="color: #9A968C; font-size: 15px">Above 100x</div></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><div style="font-size: 44px; line-height: 1; font-weight: 800; letter-spacing: -0.03em; color: #F2EFE6">$8.73M</div><div style="color: #9A968C; font-size: 15px">DEX volume, 24h</div></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><div style="font-size: 44px; line-height: 1; font-weight: 800; letter-spacing: -0.03em; color: #F2EFE6">1,448</div><div style="color: #9A968C; font-size: 15px">Pools read</div></div>
+</section>
+<section style="display: flex; flex-direction: column; gap: 20px; padding-bottom: 80px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px">
+<h2 style="margin: 0; font-size: 28px; font-weight: 700; letter-spacing: -0.02em">Cap against cash</h2>
+<div style="display: flex; gap: 20px; color: #9A968C; font-size: 14px"><span>Across: on paper</span><span>Up: can leave</span></div>
+</div>
+<div style="position: relative; aspect-ratio: 1200 / 480; border: 1px solid #1E1E1C; box-sizing: border-box">
+<svg viewBox="0 0 1200 480" preserveAspectRatio="none" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; font-family: 'Geist', system-ui, sans-serif">
+<text x="238.8" y="470" fill="#9A968C" font-size="13" text-anchor="middle">$10M</text><line x1="238.8" y1="0" x2="238.8" y2="450" stroke="#1E1E1C" stroke-width="1"></line><text x="838.8" y="470" fill="#9A968C" font-size="13" text-anchor="middle">$100M</text><line x1="838.8" y1="0" x2="838.8" y2="450" stroke="#1E1E1C" stroke-width="1"></line>
+<text x="8" y="448.4" fill="#9A968C" font-size="13">$10K</text><line x1="0" y1="456.4" x2="1200" y2="456.4" stroke="#1E1E1C" stroke-width="1"></line><text x="8" y="296.3" fill="#9A968C" font-size="13">$100K</text><line x1="0" y1="304.3" x2="1200" y2="304.3" stroke="#1E1E1C" stroke-width="1"></line><text x="8" y="144.1" fill="#9A968C" font-size="13">$1M</text><line x1="0" y1="152.1" x2="1200" y2="152.1" stroke="#1E1E1C" stroke-width="1"></line>
+<line x1="0.0" y1="60.5" x2="238.8" y2="0.0" stroke="#F2EFE6" stroke-opacity="0.6" stroke-width="1" stroke-dasharray="0"></line><text x="230.8" y="20" fill="#9A968C" font-size="13" text-anchor="end">1x</text>
+<line x1="0.0" y1="212.7" x2="838.8" y2="0.0" stroke="#34342F" stroke-opacity="1" stroke-width="1" stroke-dasharray="3 6"></line><text x="830.8" y="20" fill="#9A968C" font-size="13" text-anchor="end">10x</text>
+<line x1="0.0" y1="364.8" x2="1200.0" y2="60.5" stroke="#34342F" stroke-opacity="1" stroke-width="1" stroke-dasharray="3 6"></line><text x="1190" y="52.5" fill="#9A968C" font-size="13" text-anchor="end">100x</text>
+<line x1="145.8" y1="480.0" x2="1200.0" y2="212.7" stroke="#34342F" stroke-opacity="1" stroke-width="1" stroke-dasharray="3 6"></line><text x="1190" y="204.7" fill="#9A968C" font-size="13" text-anchor="end">1000x</text>
+<line x1="745.8" y1="480.0" x2="1200.0" y2="364.8" stroke="#34342F" stroke-opacity="1" stroke-width="1" stroke-dasharray="3 6"></line><text x="1190" y="356.8" fill="#9A968C" font-size="13" text-anchor="end">10000x</text>
+<circle cx="471.4" cy="162.6" r="5" fill="#F2EFE6" fill-opacity="0.5"></circle><circle cx="462.8" cy="104.9" r="5" fill="#F2EFE6" fill-opacity="0.5"></circle><circle cx="462.3" cy="147.8" r="5" fill="#F2EFE6" fill-opacity="0.5"></circle><circle cx="454.0" cy="85.1" r="5" fill="#F2EFE6" fill-opacity="0.5"></circle><circle cx="450.4" cy="158.7" r="5" fill="#F2EFE6" fill-opacity="0.5"></circle><circle cx="419.6" cy="161.2" r="5" fill="#F2EFE6" fill-opacity="0.5"></circle><circle cx="395.6" cy="167.3" r="5" fill="#F2EFE6" fill-opacity="0.5"></circle><circle cx="394.0" cy="169.2" r="5" fill="#F2EFE6" fill-opacity="0.5"></circle><circle cx="351.0" cy="194.8" r="5" fill="#F2EFE6" fill-opacity="0.5"></circle><circle cx="345.9" cy="208.2" r="5" fill="#F2EFE6" fill-opacity="0.5"></circle><circle cx="286.2" cy="183.3" r="5" fill="#F2EFE6" fill-opacity="0.5"></circle><circle cx="255.5" cy="151.0" r="5" fill="#F2EFE6" fill-opacity="0.5"></circle><circle cx="251.7" cy="300.6" r="5" fill="#F2EFE6" fill-opacity="0.5"></circle><circle cx="244.5" cy="220.8" r="5" fill="#F2EFE6" fill-opacity="0.5"></circle><circle cx="239.5" cy="171.3" r="5" fill="#F2EFE6" fill-opacity="0.5"></circle><circle cx="236.8" cy="243.7" r="5" fill="#F2EFE6" fill-opacity="0.5"></circle><circle cx="226.9" cy="139.3" r="5" fill="#F2EFE6" fill-opacity="0.5"></circle><circle cx="222.7" cy="261.9" r="5" fill="#F2EFE6" fill-opacity="0.5"></circle><circle cx="201.6" cy="247.7" r="5" fill="#F2EFE6" fill-opacity="0.5"></circle><circle cx="198.7" cy="189.2" r="5" fill="#F2EFE6" fill-opacity="0.5"></circle><circle cx="174.9" cy="207.5" r="5" fill="#F2EFE6" fill-opacity="0.5"></circle><circle cx="153.7" cy="448.5" r="5" fill="#F2EFE6" fill-opacity="0.5"></circle><circle cx="146.5" cy="222.1" r="5" fill="#F2EFE6" fill-opacity="0.5"></circle><circle cx="145.3" cy="204.6" r="5" fill="#F2EFE6" fill-opacity="0.5"></circle><circle cx="142.1" cy="202.8" r="5" fill="#F2EFE6" fill-opacity="0.5"></circle><circle cx="137.0" cy="184.4" r="5" fill="#F2EFE6" fill-opacity="0.5"></circle><circle cx="126.1" cy="272.8" r="5" fill="#F2EFE6" fill-opacity="0.5"></circle><circle cx="100.7" cy="224.9" r="5" fill="#F2EFE6" fill-opacity="0.5"></circle>
+</svg>
+<sc-for list="{{pins}}" as="p" hint-placeholder-count="12"><a href="Token.dc.html" aria-label="{{p.sym}}" onMouseEnter="{{p.over}}" onMouseLeave="{{p.out}}" style="position: absolute; width: 34px; height: 34px; margin: -17px 0 0 -17px; border-radius: 50%; overflow: hidden; display: block; left: {{p.left}}; top: {{p.top}}; outline: {{p.ring}}"><img src="{{p.logo}}" alt="" style="width: 100%; height: 100%; object-fit: cover; display: block"></a></sc-for>
+<sc-if value="{{tip.on}}" hint-placeholder-val="{{ false }}"><div style="position: absolute; pointer-events: none; transform: {{tip.shift}}; background: #F2EFE6; color: #0A0A0A; padding: 12px 14px; display: flex; flex-direction: column; gap: 4px; min-width: 150px; font-size: 14px; z-index: 2; left: {{tip.left}}; top: {{tip.top}}"><div style="font-weight: 800; font-size: 16px">{{tip.sym}}</div><div style="display: flex; justify-content: space-between; gap: 16px"><span>On paper</span><span style="font-weight: 600">{{tip.cap}}</span></div><div style="display: flex; justify-content: space-between; gap: 16px"><span>Can leave</span><span style="font-weight: 600">{{tip.q}}</span></div><div style="display: flex; justify-content: space-between; gap: 16px"><span>Ratio</span><span style="font-weight: 800">{{tip.ratio}}</span></div></div></sc-if>
+</div>
+</section>
+<section>
+<div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; padding-bottom: 20px">
+<div style="display: flex; gap: 4px">
+<sc-for list="{{tabs}}" as="t" hint-placeholder-count="3"><button onClick="{{t.pick}}" style="height: 44px; border-radius: 10px; border: 0; font-size: 15px; font-weight: 600; cursor: pointer; padding: 0 16px; background: {{t.bg}}; color: {{t.fg}}">{{t.label}}</button></sc-for>
+</div>
+<div style="display: flex; align-items: center; gap: 4px">
+<span style="color: #9A968C; font-size: 14px; padding-right: 8px">Sell</span>
+<sc-for list="{{sizes}}" as="z" hint-placeholder-count="3"><button onClick="{{z.pick}}" style="height: 44px; border-radius: 10px; border: 0; font-size: 15px; font-weight: 600; cursor: pointer; padding: 0 14px; background: {{z.bg}}; color: {{z.fg}}">{{z.label}}</button></sc-for>
+</div>
+</div>
+<div style="overflow-x: auto">
+<table class="t" style="width: 100%; min-width: 980px; font-size: 16px">
+<thead>
+<tr>
+<th scope="col" style="width: 4%; text-align: left">#</th>
+<th scope="col" style="width: 23%; text-align: left">Token</th>
+<th scope="col" style="width: 11%; text-align: left">7 days</th>
+<th scope="col" style="width: 10%; text-align: right">On paper</th>
+<th scope="col" style="width: 10%; text-align: right">Can leave</th>
+<th scope="col" style="width: 10%; text-align: right">Paper ratio</th>
+<th scope="col" style="width: 13%"><br></th>
+<th scope="col" style="width: 9%; text-align: right">Volume</th>
+<th scope="col" style="width: 10%; text-align: right">Price drop</th>
+</tr>
+</thead>
+<tbody>
+<sc-for list="{{rows}}" as="r" hint-placeholder-count="12">
+<tr>
+<td style="color: #9A968C">{{r.rank}}</td>
+<th scope="row" style="text-align: left"><a href="Token.dc.html" style="display: flex; align-items: center; gap: 12px; color: #F2EFE6; text-decoration: none; min-height: 44px"><img src="{{r.logo}}" alt="" style="width: 36px; height: 36px; border-radius: 50%; object-fit: cover; flex: none"><span style="font-weight: 700">{{r.sym}}</span><span style="color: #9A968C; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{r.name}}</span></a></th>
+<td><svg viewBox="0 0 100 28" preserveAspectRatio="none" aria-hidden="true" style="width: 100%; height: 28px; display: block; overflow: visible"><path d="{{r.spark}}" fill="none" stroke="#F2EFE6" stroke-opacity="0.8" stroke-width="1.5" vector-effect="non-scaling-stroke"></path></svg></td>
+<td style="text-align: right">{{r.capText}}</td>
+<td style="text-align: right; color: #FF5A1F">{{r.qText}}</td>
+<td style="text-align: right; font-weight: 800; font-size: 20px; letter-spacing: -0.02em">{{r.ratioText}}</td>
+<td><div style="position: relative; height: 14px; border: 1px solid rgba(242,239,230,0.45); background: repeating-linear-gradient(135deg, rgba(242,239,230,0.18) 0 1px, transparent 1px 6px); box-sizing: border-box"><div style="position: absolute; left: 0; top: 0; bottom: 0; min-width: 2px; background: #FF5A1F; width: {{r.w}}"></div></div></td>
+<td style="text-align: right; color: #9A968C">{{r.volText}}</td>
+<td style="text-align: right">{{r.dropText}}</td>
+</tr>
+</sc-for>
+</tbody>
+</table>
+</div>
+</section>
+<footer style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; padding: 40px 0 48px; color: #9A968C; font-size: 14px">
+<span>Solana DEX pools only</span>
+<a href="https://www.coingecko.com/en/api" style="color: #9A968C">Data by CoinGecko</a>
+</footer>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2440}}'>
+class Component extends DCLogic {
+tok() { return [{"sym":"TRUMP","name":"Official Trump","logo":"/_blob/9ca0aea8547894f06a6320d93a355157","cap":238435742,"q":2175591,"vol":693764,"s":[0.76817,0.75776,0.73386,0.72743,0.73936,0.74331,0.75567,0.7549,0.74988,0.75609,0.75327,0.76195,0.74831,0.75034,0.74006,0.73308,0.72969,0.72837,0.7521,0.74848,0.76867,0.76594,0.77286,0.76079,0.75613,0.7455,0.74318,0.7301,0.71679,0.7465,0.74667,0.74836,0.75051,0.75414,0.74809,0.73397,0.73621,0.74564,0.74077,0.73668,0.7536,0.74253]},{"sym":"PENGU","name":"Pudgy Penguins","logo":"/_blob/2a0cc9e69a9d317e25fb28e541994914","cap":203746043,"q":2091981,"vol":466263,"s":[0.0035421,0.0035202,0.0034946,0.0035019,0.0035469,0.003503,0.0034874,0.0034448,0.0034036,0.003389,0.0033889,0.0034018,0.0033215,0.0033948,0.0033737,0.0033305,0.0033438,0.0032884,0.0033865,0.0032692,0.0033534,0.0033508,0.0034524,0.0033709,0.0033115,0.0033022,0.0032617,0.0032481,0.0031465,0.0032533,0.003222,0.0032524,0.003266,0.003242,0.0032285,0.0032028,0.0032103,0.0032069,0.0031993,0.0032256,0.0032938,0.003239]},{"sym":"BONK","name":"Bonk","logo":"/_blob/b5c49b570cb16fc1b76c95c57860c884","cap":166136512,"q":630723,"vol":145433,"s":[0.0000018813,0.0000018816,0.0000018721,0.0000019071,0.0000019577,0.0000019646,0.0000019579,0.0000019329,0.0000019259,0.0000019348,0.0000019316,0.0000019274,0.000001906,0.0000018994,0.0000018893,0.0000018758,0.0000018957,0.0000018851,0.0000019578,0.0000019048,0.0000019087,0.0000018956,0.0000019157,0.000001893,0.000001869,0.0000018754,0.0000018676,0.0000018667,0.0000018322,0.0000018646,0.0000018529,0.000001873,0.0000018959,0.0000019266,0.0000018997,0.0000018886,0.0000018916,0.0000018912,0.000001888,0.0000018808,0.0000019016,0.0000018805]},{"sym":"WIF","name":"dogwifhat","logo":"/_blob/86400b041d1b0c2b1f485e0cad62b6b6","cap":112955877,"q":1692541,"vol":169250,"s":[0.12745,0.12653,0.12772,0.12616,0.12557,0.12619,0.12574,0.12441,0.12417,0.12236,0.12305,0.12358,0.12107,0.12119,0.11949,0.11744,0.11718,0.11527,0.11599,0.11455,0.11584,0.11625,0.12034,0.11872,0.11834,0.11798,0.11604,0.11571,0.1135,0.11474,0.11528,0.11512,0.11608,0.11524,0.11343,0.11229,0.1135,0.11254,0.11206,0.11275,0.11459,0.11359]},{"sym":"USELESS","name":"Useless Coin","logo":"/_blob/cb814460e5caf35b467334139b6546ee","cap":77074504,"q":1513164,"vol":573080,"s":[0.080615,0.080926,0.080115,0.079275,0.082594,0.078413,0.080129,0.078902,0.079862,0.07947,0.082024,0.085849,0.080509,0.081193,0.079238,0.078739,0.088816,0.083502,0.081922,0.081635,0.083257,0.082112,0.083672,0.082158,0.079173,0.079725,0.078143,0.077374,0.074413,0.075362,0.074553,0.072557,0.076756,0.077275,0.078873,0.077532,0.076476,0.078911,0.077508,0.07825,0.077727,0.076257]},{"sym":"DOG","name":"Dog","logo":"/_blob/b85b209bd9f4b52d6564dcaff91a50e8","cap":59266980,"q":107312,"vol":55837,"s":[0.00063958,0.00066181,0.00063304,0.00064242,0.00062659,0.00061221,0.00062389,0.00063475,0.00063464,0.0005914,0.00059788,0.00060709,0.00062494,0.00064184,0.0006314,0.00062116,0.00062431,0.00062923,0.00066313,0.00062441,0.00063193,0.00062986,0.00063229,0.00062279,0.0006225,0.00062109,0.00060423,0.00059097,0.00059089,0.00060578,0.00060538,0.00060378,0.00060027,0.00062536,0.00060611,0.00060129,0.00059994,0.00059668,0.00060332,0.0005922,0.00062345,0.00058802]},{"sym":"FARTCOIN","name":"Fartcoin","logo":"/_blob/282e9ea50b4583558346a64aa7c29e94","cap":57688602,"q":2157530,"vol":553845,"s":[0.05988,0.060056,0.06032,0.061163,0.061307,0.06256,0.063357,0.062192,0.060389,0.060299,0.060047,0.059733,0.059113,0.059829,0.058715,0.057479,0.057968,0.05649,0.056724,0.056225,0.058135,0.057673,0.059236,0.057699,0.057762,0.057821,0.056903,0.056477,0.054812,0.055514,0.055774,0.056737,0.055878,0.056396,0.055037,0.054622,0.054718,0.056913,0.057499,0.057556,0.058583,0.057814]},{"sym":"BAN","name":"Comedian","logo":"/_blob/45fac6e530f951e10ac6def6863de022","cap":55640574,"q":1073195,"vol":184725,"s":[0.038137,0.037909,0.037929,0.038353,0.037853,0.037226,0.036301,0.036222,0.03719,0.037524,0.037768,0.038973,0.048273,0.04679,0.047353,0.049364,0.050759,0.052539,0.056766,0.058211,0.060243,0.058295,0.057162,0.055395,0.0539,0.05364,0.054056,0.055011,0.053421,0.052001,0.050497,0.052205,0.053961,0.053506,0.053943,0.054555,0.055148,0.0559,0.055459,0.055537,0.05633,0.056362]},{"sym":"MELANIA","name":"Melania Meme","logo":"/_blob/be3fd58d49ec33aaab353ae782051a11","cap":43436385,"q":3413448,"vol":1253,"s":[0.042204,0.041635,0.041447,0.041864,0.042415,0.042234,0.042486,0.042509,0.04228,0.042549,0.043971,0.044075,0.043928,0.044798,0.044478,0.043923,0.043654,0.043503,0.045199,0.04471,0.046199,0.045238,0.04627,0.044892,0.044451,0.044639,0.043913,0.04372,0.043311,0.044563,0.044276,0.044373,0.044339,0.044633,0.044281,0.044054,0.043645,0.043834,0.043688,0.043667,0.044011,0.043835]},{"sym":"BABYDOGE","name":"Baby Doge Coin","logo":"/_blob/c3d7b5fdd91408d1c1c0a211f41ef3c2","cap":39202495,"q":86914,"vol":5545,"s":[2.1345e-10,2.1581e-10,2.1513e-10,2.178e-10,2.1978e-10,2.1805e-10,2.1715e-10,2.1485e-10,2.1409e-10,2.1284e-10,2.1518e-10,2.1646e-10,2.1244e-10,2.1426e-10,2.1365e-10,2.1211e-10,2.1528e-10,2.1428e-10,2.2092e-10,2.1551e-10,2.1825e-10,2.1513e-10,2.1704e-10,2.1421e-10,2.1144e-10,2.1071e-10,2.0861e-10,2.084e-10,2.0662e-10,2.1458e-10,2.126e-10,2.1333e-10,2.1522e-10,2.1242e-10,2.0994e-10,2.0853e-10,2.0977e-10,2.0926e-10,2.088e-10,2.1182e-10,2.1417e-10,2.1178e-10]},{"sym":"BOME","name":"Book of Meme","logo":"/_blob/371747076e515dc357b1d7fa306f4ce1","cap":28303084,"q":4052612,"vol":563267,"s":[0.00040028,0.00040208,0.00041273,0.00042813,0.00042334,0.00042985,0.00042594,0.00042336,0.00041612,0.00041933,0.00043973,0.00043852,0.00042044,0.00042214,0.00041656,0.00041293,0.00042454,0.00041242,0.00042041,0.00041342,0.00041386,0.00041456,0.00041476,0.00040651,0.0004023,0.00040189,0.00039907,0.00039876,0.00039246,0.00039627,0.00039898,0.00039911,0.00041674,0.00041268,0.00040527,0.00040158,0.00040172,0.00040231,0.00040235,0.0004069,0.00042361,0.00041877]},{"sym":"SLERF","name":"Slerf","logo":"/_blob/f4e650695f324b845f1279b92a8f5752","cap":5612777,"q":5137454,"vol":85,"s":[0.012105,0.012151,0.012011,0.012001,0.012047,0.012164,0.012005,0.011703,0.011638,0.011644,0.011682,0.011778,0.011536,0.01179,0.011657,0.011692,0.011775,0.011867,0.012266,0.011992,0.012189,0.011936,0.011907,0.011715,0.011522,0.011571,0.011305,0.011374,0.011113,0.011208,0.011141,0.010959,0.011236,0.011265,0.011294,0.011327,0.011316,0.011313,0.011202,0.011233,0.01142,0.011274]}]; }
+pins() { return [{"sym":"TRUMP","logo":"/_blob/9ca0aea8547894f06a6320d93a355157","left":"88.77%","top":"21.00%","cap":"$238.4M","q":"$2.18M","ratio":"110x"},{"sym":"PENGU","logo":"/_blob/2a0cc9e69a9d317e25fb28e541994914","left":"85.35%","top":"21.54%","cap":"$203.7M","q":"$2.09M","ratio":"97x"},{"sym":"BONK","logo":"/_blob/b5c49b570cb16fc1b76c95c57860c884","left":"80.92%","top":"38.04%","cap":"$166.1M","q":"$631K","ratio":"263x"},{"sym":"WIF","logo":"/_blob/86400b041d1b0c2b1f485e0cad62b6b6","left":"72.54%","top":"24.45%","cap":"$113.0M","q":"$1.69M","ratio":"67x"},{"sym":"USELESS","logo":"/_blob/cb814460e5caf35b467334139b6546ee","left":"64.24%","top":"25.99%","cap":"$77.1M","q":"$1.51M","ratio":"51x"},{"sym":"DOG","logo":"/_blob/b85b209bd9f4b52d6564dcaff91a50e8","left":"58.54%","top":"62.42%","cap":"$59.3M","q":"$107K","ratio":"552x"},{"sym":"FARTCOIN","logo":"/_blob/282e9ea50b4583558346a64aa7c29e94","left":"57.95%","top":"21.11%","cap":"$57.7M","q":"$2.16M","ratio":"27x"},{"sym":"BAN","logo":"/_blob/45fac6e530f951e10ac6def6863de022","left":"57.17%","top":"30.72%","cap":"$55.6M","q":"$1.07M","ratio":"52x"},{"sym":"MELANIA","logo":"/_blob/be3fd58d49ec33aaab353ae782051a11","left":"51.79%","top":"14.80%","cap":"$43.4M","q":"$3.41M","ratio":"13x"},{"sym":"BABYDOGE","logo":"/_blob/c3d7b5fdd91408d1c1c0a211f41ef3c2","left":"49.56%","top":"65.32%","cap":"$39.2M","q":"$86.9K","ratio":"451x"},{"sym":"BOME","logo":"/_blob/371747076e515dc357b1d7fa306f4ce1","left":"42.49%","top":"12.43%","cap":"$28.3M","q":"$4.05M","ratio":"7.0x"},{"sym":"SLERF","logo":"/_blob/f4e650695f324b845f1279b92a8f5752","left":"7.36%","top":"9.17%","cap":"$5.61M","q":"$5.14M","ratio":"1.1x"}]; }
+usd(n) { return n < 1000 ? '$' + Math.round(n) : n >= 1e9 ? '$' + (n / 1e9).toFixed(2) + 'B' : n >= 1e7 ? '$' + (n / 1e6).toFixed(1) + 'M' : n >= 1e6 ? '$' + (n / 1e6).toFixed(2) + 'M' : n >= 1e5 ? '$' + Math.round(n / 1e3) + 'K' : '$' + (n / 1e3).toFixed(1) + 'K'; }
+renderVals() {
+const st = this.state || {};
+const sort = st.sort || 'paper', size = st.size || 100000;
+const on = { bg: '#F2EFE6', fg: '#0A0A0A' }, off = { bg: 'transparent', fg: '#9A968C' };
+const tabs = [['paper', 'Most paper'], ['real', 'Most real'], ['big', 'Biggest']].map(([id, label]) => ({ label, pick: () => this.setState({ sort: id }), ...(sort === id ? on : off) }));
+const sizes = [[10000, '$10K'], [100000, '$100K'], [1000000, '$1M']].map(([v, label]) => ({ label, pick: () => this.setState({ size: v }), ...(size === v ? on : off) }));
+const list = this.tok().map((o) => ({ ...o, ratio: o.cap / o.q }));
+list.sort((a, b) => sort === 'paper' ? b.ratio - a.ratio : sort === 'real' ? a.ratio - b.ratio : b.cap - a.cap);
+const rows = list.map((o, i) => {
+const d = 1 - Math.pow(o.q / (o.q + size), 2);
+const lo = Math.min.apply(null, o.s), hi = Math.max.apply(null, o.s);
+const spark = 'M' + o.s.map((v, k) => (k / (o.s.length - 1) * 100).toFixed(1) + ' ' + (26 - (v - lo) / (hi - lo || 1) * 24).toFixed(1)).join(' L');
+return { rank: i + 1, sym: o.sym, name: o.name, logo: o.logo, spark, capText: this.usd(o.cap), qText: this.usd(o.q), volText: this.usd(o.vol), ratioText: o.ratio >= 10 ? Math.round(o.ratio) + 'x' : o.ratio.toFixed(1) + 'x', w: Math.min(100, o.q / o.cap * 100).toFixed(2) + '%', dropText: (d * 100 >= 10 ? Math.round(d * 100) : (d * 100).toFixed(1)) + '%' };
+});
+const all = this.pins();
+const pins = all.map((p) => ({ ...p, ring: st.hover === p.sym ? '2px solid #FF5A1F' : '2px solid #0A0A0A', over: () => this.setState({ hover: p.sym }), out: () => this.setState({ hover: null }) }));
+const h = all.find((p) => p.sym === st.hover);
+const tip = h ? { on: true, ...h, shift: parseFloat(h.left) > 70 ? 'translate(calc(-100% - 26px), -50%)' : 'translate(26px, -50%)' } : { on: false };
+return { tabs, sizes, rows, pins, tip };
+}
+}
+</script>
+</body>
+</html>
