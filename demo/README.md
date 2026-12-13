@@ -22,8 +22,9 @@ node build.mjs --run runs/live --out out/papercap-demo.mp4         # lay the voi
 
 The first twenty seconds stay on the map and the list; the rest walks through
 the boards, sorting, search, a token page, a wallet, the share card, the
-widget and the method. Nothing is cut: the clip is the recording with the
-voice laid in.
+widget and the method. Nothing is cut. A wait of more than a second would run
+fast with a mark on screen; this recording had none, so the clip is the
+recording with the voice laid in.
 
 The voice reads the two totals of the memecoin board. They change when the
 board is rebuilt: `demo.mjs` stops before recording when the page and `hero1`
