@@ -11,3 +11,4 @@ docs
 tests
 *.tsbuildinfo
 .DS_Store
+demo

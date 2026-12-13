@@ -213,6 +213,7 @@ scripts/seed.mts     writes data/seed, the snapshots the boards start from
 deploy/              Dockerfile, compose file and Caddy site block of the hosted instance
 design/              the generator of the design boards the app was built from
 docs/                screenshots and the demo clip
+demo/                the script that records the demo clip from the live site
 ```
 
 ## License

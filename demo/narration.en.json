@@ -1,0 +1,37 @@
+{
+  "voice": "en-US-BrianMultilingualNeural",
+  "rate": "+10%",
+  "dir": "voice-en",
+  "speak": {
+    "$1.46B": "one point four six billion dollars",
+    "$56.8M": "fifty six point eight million dollars",
+    "Pump.fun": "Pump fun",
+    "LetsBonk": "Lets Bonk",
+    "CoinGecko": "Coin Gecko",
+    "papercap.nerfdev.com": "paper cap dot nerf dev dot com"
+  },
+  "lines": {
+    "vision1": "This is Paper Cap. Every token shows a market cap, but that number is only paper.",
+    "vision2": "What holders can really take out is the cash sitting in the pools.",
+    "vision3": "So we put the two side by side. No market cap without the cash behind it.",
+    "vision4": "Every pool on Solana, read live through the CoinGecko API.",
+    "hero1": "Right now, the top Solana memecoins show $1.46B on paper. Only $56.8M can leave.",
+    "hero2": "There is a board for every launchpad: Pump.fun, LetsBonk, Believe, Moonshot.",
+    "board1": "Sort by the most paper, or by the most real.",
+    "board2": "Pick a sale size, and see how far the price would fall.",
+    "search1": "Search any token, or paste an address.",
+    "token1": "A token page opens with the same two numbers, and the ratio between them.",
+    "token2": "Candles and volume come from the main pool, with supply, holders and authorities beside them.",
+    "token3": "Then the pool itself: its cash, volume, trades and traders over the last day.",
+    "sell1": "Sell it prices a real exit. The gap between paper and cash is the haircut.",
+    "sell2": "This is the top holder's bag, and what it would actually get.",
+    "pools1": "Every pool is listed with its cash side, next to the bids waiting on exchanges.",
+    "holders1": "And the top holders, each with what they could walk away with.",
+    "wallet1": "Now a whole wallet. Paste an address, or connect your own.",
+    "wallet2": "Thirty bags, read straight from Solana. Orange is the part that can leave.",
+    "share1": "Any token or wallet can be shared as a card.",
+    "embed1": "Or embedded as a live widget: card, curve or strip, dark or light.",
+    "method1": "The method is open: what counts as cash, how a sale is priced, and where the count stops.",
+    "outro1": "Paper Cap. See what a market cap is really worth. Try it at papercap.nerfdev.com."
+  }
+}
